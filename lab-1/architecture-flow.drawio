@@ -1,0 +1,63 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.15 Chrome/134.0.6998.205 Electron/35.2.1 Safari/537.36" version="26.2.15">
+  <diagram name="Page-1" id="PDrP_gcYFTWLnMqFZ6er">
+    <mxGraphModel dx="1042" dy="708" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="f1LbJDsHQEyYkA50AZ3h-46" value="Logic &amp; Data" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="42" y="347" width="314" height="256" as="geometry" />
+        </mxCell>
+        <mxCell id="f1LbJDsHQEyYkA50AZ3h-47" value="Client / User Interface" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="359" height="254" as="geometry" />
+        </mxCell>
+        <mxCell id="f1LbJDsHQEyYkA50AZ3h-48" value="Browser" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="146" y="45" width="117" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="f1LbJDsHQEyYkA50AZ3h-49" value="Frontend Layer / User Interface" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="74" y="171" width="260" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="f1LbJDsHQEyYkA50AZ3h-50" value="Backend Server" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="119" y="372" width="170" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="f1LbJDsHQEyYkA50AZ3h-51" value="Database MongoDB" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="130" y="498" width="149" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="f1LbJDsHQEyYkA50AZ3h-52" value="Interaksi User" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0.01;rounded=0;" edge="1" parent="1" source="f1LbJDsHQEyYkA50AZ3h-48" target="f1LbJDsHQEyYkA50AZ3h-49">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f1LbJDsHQEyYkA50AZ3h-53" value="HTTP Request / API Call" style="curved=1;startArrow=none;endArrow=block;exitX=0.31;exitY=1.01;entryX=0.25;entryY=0;rounded=0;" edge="1" parent="1" source="f1LbJDsHQEyYkA50AZ3h-49" target="f1LbJDsHQEyYkA50AZ3h-50">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="123" y="274" />
+              <mxPoint x="123" y="347" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f1LbJDsHQEyYkA50AZ3h-54" value="Query Data" style="curved=1;startArrow=none;endArrow=block;exitX=0.32;exitY=1;entryX=0.25;entryY=0;rounded=0;" edge="1" parent="1" source="f1LbJDsHQEyYkA50AZ3h-50" target="f1LbJDsHQEyYkA50AZ3h-51">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="134" y="462" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f1LbJDsHQEyYkA50AZ3h-55" value="Send Data" style="curved=1;startArrow=none;endArrow=block;exitX=0.72;exitY=0;entryX=0.66;entryY=1;rounded=0;" edge="1" parent="1" source="f1LbJDsHQEyYkA50AZ3h-51" target="f1LbJDsHQEyYkA50AZ3h-50">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="267" y="462" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f1LbJDsHQEyYkA50AZ3h-56" value="HTTP Response" style="curved=1;startArrow=none;endArrow=block;exitX=0.75;exitY=0;entryX=0.69;entryY=1.01;rounded=0;" edge="1" parent="1" source="f1LbJDsHQEyYkA50AZ3h-50" target="f1LbJDsHQEyYkA50AZ3h-49">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="286" y="347" />
+              <mxPoint x="286" y="274" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
