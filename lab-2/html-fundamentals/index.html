@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Fundamentals - Tugas Lab</title>
+  </head>
+  <body>
+    <header>
+      <h1>Selamat Datang di Portal Belajar HTML</h1>
+      <nav>
+        <ul>
+          <li><a href="#artikel-utama">Artikel Utama</a></li>
+          <li><a href="#form-pendaftaran">Formulir Pendaftaran</a></li>
+          <li>
+            <a href="https://www.google.com" target="_blank"
+              >Tautan Eksternal (Google)</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="artikel-utama">
+        <article>
+          <h2>Mengenal Dasar-Dasar Pengembangan Web</h2>
+          <p>
+            HTML (HyperText Markup Language) adalah bahasa standar untuk membuat
+            halaman web. Dengan HTML, kita dapat menyusun struktur sebuah
+            dokumen agar bisa ditampilkan dengan benar oleh browser.
+          </p>
+
+          <p>
+            Belajar coding itu menyenangkan dan membutuhkan konsistensi.<br />Mulai
+            dari hal kecil setiap hari akan membawa perubahan besar.
+          </p>
+          <hr />
+
+          <h3>Komponen Utama HTML</h3>
+          <p>
+            Berikut adalah beberapa tipe list yang sering digunakan dalam
+            menyusun konten:
+          </p>
+
+          <h4>Daftar Terurut (Ordered List)</h4>
+          <ol>
+            <li>Langkah pertama: Buat struktur folder project.</li>
+            <li>Langkah kedua: Buat file index.html.</li>
+            <li>Langkah ketiga: Tulis struktur kode dasar HTML.</li>
+          </ol>
+
+          <h4>Daftar Tidak Terurut (Unordered List)</h4>
+          <ul>
+            <li>Tag untuk teks (h1, p, br)</li>
+            <li>Tag untuk kontainer (div, section, article)</li>
+            <li>Tag untuk formulir (form, input, button)</li>
+          </ul>
+        </article>
+      </section>
+
+      <hr />
+
+      <section id="form-pendaftaran">
+        <h2>Formulir Pendaftaran Akun</h2>
+        <form action="#" method="POST">
+          <p>
+            <label for="nama">Nama Lengkap:</label><br />
+            <input
+              type="text"
+              id="nama"
+              name="nama"
+              placeholder="Masukkan nama lengkap Anda"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="email">Alamat Email:</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="contoh@email.com"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="password">Kata Sandi:</label><br />
+            <input type="password" id="password" name="password" required />
+          </p>
+
+          <p>
+            <label>Jenis Kelamin:</label><br />
+            <input type="radio" id="pria" name="gender" value="pria" />
+            <label for="pria">Pria</label>
+            <input type="radio" id="wanita" name="gender" value="wanita" />
+            <label for="wanita">Wanita</label>
+          </p>
+
+          <p>
+            <input
+              type="checkbox"
+              id="setuju"
+              name="setuju"
+              value="ya"
+              required
+            />
+            <label for="setuju"
+              >Saya menyetujui syarat dan ketentuan yang berlaku.</label
+            >
+          </p>
+
+          <p>
+            <button type="submit">Kirim Pendaftaran</button>
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Tugas HTML Fundamentals. Semua Hak Dilindungi.</p>
+    </footer>
+  </body>
+</html>
